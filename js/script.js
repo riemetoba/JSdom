@@ -5,6 +5,7 @@ pressBtn.addEventListener("click", () => {
   console.log(inputAge.value);
   if (inputAge.value > 23 && inputAge.value <= 32) {
     title.innerText = "You are eligible for Govt Job.";
+    title.style.color = 'green';
     let utterance = new SpeechSynthesisUtterance(
       "You are eligible for Govt Job."
     );
